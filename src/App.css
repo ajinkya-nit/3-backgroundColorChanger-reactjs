@@ -1,0 +1,53 @@
+#red {
+  background-color: red;
+}
+
+#green {
+  background-color: green;
+}
+
+#blue {
+  background-color: blue;
+}
+
+#white {
+  background-color: white;
+  color: black;
+}
+
+#black {
+  background-color: black;
+}
+
+#outerdiv {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+}
+
+.navbar{
+  bottom: 20px;
+  left: 50%;
+  /* transform: translateX(-50%); */
+  background-color: #000;
+  color: #fff;
+  display: inline-flex;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  align-items: center;
+  border-radius: 10px;
+}
+
+.navbar div{
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar div:hover{
+  background-color: rgba(255,255,255,0.08);
+}
